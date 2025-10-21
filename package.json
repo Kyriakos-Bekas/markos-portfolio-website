@@ -6,12 +6,14 @@
     "dev": "next dev --turbopack",
     "dev:email": "email dev",
     "build": "next build --turbopack",
-    "start": "next start"
+    "start": "next start",
+    "audit": "better-npm-audit audit -p"
   },
   "dependencies": {
     "@react-email/components": "^0.5.7",
     "@react-email/render": "^1.4.0",
     "@react-email/tailwind": "^1.2.2",
+    "better-npm-audit": "^3.11.0",
     "clsx": "^2.1.1",
     "framer-motion": "^12.23.24",
     "next": "15.5.6",
